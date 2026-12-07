@@ -17,7 +17,7 @@ A Java desktop and command-line application for exploring and comparing Montréa
 
 **Technologies:** Java 17, Swing, Apache Commons CSV, Maven, JUnit, GitHub Actions.
 
-### AI-Powered Discord Bot
+### [AI-Powered Discord Bot](https://github.com/josh-gedeon/discord-bot)
 
 A Python Discord bot that integrates Groq's API to generate AI-powered responses.
 
