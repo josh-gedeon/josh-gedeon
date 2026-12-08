@@ -28,11 +28,15 @@ A lightweight command-line calculator written in C11.
 
 **Technologies:** C11, Bash, Make, GitHub Actions.
 
-### [AI-Powered Discord Bot](https://github.com/josh-gedeon/discord-bot)
+### [BibBot — AI-Powered Discord Bot](https://github.com/josh-gedeon/discord-bot)
 
-A Python Discord bot that integrates Groq's API to generate AI-powered responses.
+A Python Discord chatbot integrating Groq's API for AI-generated responses.
 
-**Technologies:** Python, Discord API, Groq API, Git.
+- Implements event-driven message handling and command processing.
+- Automatically splits long AI responses into Discord-compatible messages.
+- Manages API credentials through environment variables.
+
+**Technologies:** Python, discord.py, Groq API, python-dotenv.
 
 ## 🛠️ Technical Skills
 
