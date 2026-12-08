@@ -17,6 +17,17 @@ A Java desktop and command-line application for exploring and comparing Montréa
 
 **Technologies:** Java 17, Swing, Apache Commons CSV, Maven, JUnit, GitHub Actions.
 
+### [MiniCalc](https://github.com/josh-gedeon/minicalc)
+
+A lightweight command-line calculator written in C11.
+
+- Supports interactive REPL and direct command-line execution.
+- Implements mathematical operations, the Euclidean algorithm, and anagram detection.
+- Handles invalid inputs, numeric range errors, and arithmetic edge cases.
+- Includes 25 automated regression tests with CI on Linux and macOS.
+
+**Technologies:** C11, Bash, Make, GitHub Actions.
+
 ### [AI-Powered Discord Bot](https://github.com/josh-gedeon/discord-bot)
 
 A Python Discord bot that integrates Groq's API to generate AI-powered responses.
